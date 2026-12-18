@@ -153,6 +153,10 @@ If you use TACo in your research, please cite the paper. A machine-readable form
 }
 ```
 
+## Maintainer
+
+Jaehan Im ([@iamjaehan](https://github.com/iamjaehan)), jaehan.im@utexas.edu.
+
 ## License
 
 [MIT](LICENSE)

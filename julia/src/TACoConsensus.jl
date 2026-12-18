@@ -1,10 +1,10 @@
 """
-    TACo
+    TACoConsensus
 
 Trading Auction for Consensus: a decentralized auction through which noncooperative agents
 agree on one of `m` choices. See `taco` and `docs/ALGORITHM.md` in the repository.
 """
-module TACo
+module TACoConsensus
 
 export taco, TACoResult
 

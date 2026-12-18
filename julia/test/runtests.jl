@@ -1,4 +1,4 @@
-using TACo
+using TACoConsensus
 using Test
 
 const CASES = joinpath(@__DIR__, "..", "..", "conformance", "cases.txt")
@@ -24,7 +24,7 @@ function load_cases(path)
     return cases
 end
 
-@testset "TACo" begin
+@testset "TACoConsensus" begin
     @testset "Paper Example 2 (Table I)" begin
         r = taco([10.0 4.0; 7.0 9.0], [0.8, 1.2]; d0 = 1, γ = 0.9, ε = 0.1)
         @test r.choice == 2
@@ -49,7 +49,10 @@ end
         @test_throws ArgumentError taco([1.0 2.0; 3.0 4.0], [1.0, 1.0]; order = [1, 1])
     end
 
-    @testset "Conformance" begin
+    # The shared cases live at the repository root; they are absent when the package is
+    # installed from the registry, which ships only this directory.
+    isfile(CASES) || @info "Conformance cases not found; skipping" CASES
+    isfile(CASES) && @testset "Conformance" begin
         for c in load_cases(CASES)
             r = taco(c.C, c.b; d0 = c.d0, γ = c.γ, ε = c.ε, order = c.order,
                      max_steps = c.max_steps, stop_on_unanimity = c.unan)

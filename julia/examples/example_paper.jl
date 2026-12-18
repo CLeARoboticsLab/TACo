@@ -1,5 +1,5 @@
 # Paper, Example 2: two agents, two choices.
-using TACo
+using TACoConsensus
 
 C = [10.0 4.0; 7.0 9.0]   # intrinsic costs (agents × choices)
 b = [0.8, 1.2]            # private valuations of the traded asset

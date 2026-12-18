@@ -53,9 +53,9 @@ r.transfers   # array([ 2., -2.])
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/CLeARoboticsLab/TACo", subdir = "julia")
+Pkg.add("TACoConsensus")  # before it is registered: Pkg.add(url = "https://github.com/CLeARoboticsLab/TACo", subdir = "julia")
 
-using TACo
+using TACoConsensus
 r = taco([10.0 4.0; 7.0 9.0], [0.8, 1.2]; d0 = 1.0, γ = 0.9, ε = 0.1)  # or gamma=, epsilon=
 r.choice      # 2
 r.transfers   # [2.0, -2.0]
@@ -122,7 +122,7 @@ Indices are 0-based in Python and C++, and 1-based in Julia and MATLAB.
 docs/ALGORITHM.md     the specification every implementation follows
 conformance/          shared test cases (cases.txt) and the script that generates them
 python/               taco-consensus package (NumPy)
-julia/                TACo.jl package
+julia/                TACoConsensus.jl package
 matlab/               taco.m
 cpp/                  header-only taco.hpp + CMake
 ```

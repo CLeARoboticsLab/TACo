@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Trading Auction for Consensus (TACo): decentralized consensus among noncooperative agents"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.21"]
 authors = [{ name = "Jaehan Im" }]
 keywords = ["consensus", "auction", "multi-agent", "game theory", "noncooperative"]

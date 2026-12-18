@@ -153,6 +153,10 @@ If you use TACo in your research, please cite the paper. A machine-readable form
 }
 ```
 
+## Acknowledgement
+
+This package was developed at The University of Texas at Austin, in the [Autonomous Systems Group](https://autonomy.oden.utexas.edu/Groups/autonomous-systems-group) and the [CLeAR Lab](https://clearoboticslab.github.io/), as part of the research in the paper cited above.
+
 ## Maintainer
 
 Jaehan Im ([@iamjaehan](https://github.com/iamjaehan)), jaehan.im@utexas.edu.

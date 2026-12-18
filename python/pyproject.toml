@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taco-consensus"
+version = "0.1.0"
+description = "Trading Auction for Consensus (TACo): decentralized consensus among noncooperative agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+authors = [{ name = "Jaehan Im" }]
+keywords = ["consensus", "auction", "multi-agent", "game theory", "noncooperative"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/CLeARoboticsLab/TACo"
+Issues = "https://github.com/CLeARoboticsLab/TACo/issues"
+Paper = "https://doi.org/10.1109/TAC.2026.3725625"
+
+[tool.setuptools.packages.find]
+where = ["src"]

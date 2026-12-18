@@ -1,0 +1,21 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+
+# Julia
+julia/Manifest.toml
+
+# C++
+cpp/build/
+/build/
+
+# MATLAB
+*.asv
+*.mex*
